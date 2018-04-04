@@ -11,3 +11,5 @@ Among the older protocols (pre DMX512) are D54 which uses a stream of analogue v
 See also UNIVERSE.
 
 **Fixture:** General term for unit of lighting equipment including spotlight, flood etc.
+
+**Scene:** A pre-programmed lighting state which can be faded in and out during a one night show when there's no time for plotting.
